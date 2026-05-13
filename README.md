@@ -24,7 +24,6 @@ Aplikasi web interaktif untuk mensimulasikan algoritma enkripsi AES-128 (step-by
 ## Menjalankan Lokal
 
 ```bash
-cd app_build
 npm install
 cp .env.example .env.local
 npm run dev
@@ -35,7 +34,7 @@ Buka [http://localhost:3000](http://localhost:3000).
 ## Struktur Folder
 
 ```
-app_build/
+crypto-lab/
 ├── app/                    # App Router (Next.js 16)
 │   ├── layout.tsx
 │   ├── page.tsx            # Dashboard
